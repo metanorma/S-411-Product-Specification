@@ -719,6 +719,9 @@ S-411 uses S100_ProductSpecification without modification, but with additional r
 
 S-411 uses S100_ProtectionScheme without modification.
 
+[%portrait]
+<<<
+
 === S100_CatalogueDiscoveryMetadata
 
 S-411 uses S100_CatalogueDiscoveryMetadata without modification.

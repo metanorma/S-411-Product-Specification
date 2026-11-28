@@ -16,6 +16,9 @@
 :local-cache-only:
 :imagesdir: images
 :status: draft-development
+:publisher_2: International Hydrographic Organization
+:publisher_abbr_2: IHO
+:publisher_logo_2: images/logo-iho.svg
 
 include::sections/00-document-history.adoc[]
 

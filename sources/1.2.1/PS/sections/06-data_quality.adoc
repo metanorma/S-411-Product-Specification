@@ -30,9 +30,9 @@ If the dataset conforms to the S-100 General Feature Model, the dataset PASSES t
 
 Domain consistency is applicable for S-411 and follows the guidelines from <<iho-s100,part=5>>.
 
-Data Producers must verify that the dataset conforms to the S-411 Feature Catalogue and to <<annex-data-classification-and-encoding-guide>>.
+Data Producers must verify that the dataset conforms to the S-411 Feature Catalogue and to the Data Classification and Encoding Guide (Annex A).
 
-If the dataset conforms to the S-411 Feature Catalogue and to <<annex-data-classification-and-encoding-guide>>, the dataset PASSES this test.
+If the dataset conforms to the S-411 Feature Catalogue and to the Data Classification and Encoding Guide (Annex A), the dataset PASSES this test.
 
 ==== Format consistency
 
