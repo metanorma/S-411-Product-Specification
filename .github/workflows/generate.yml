@@ -26,10 +26,9 @@ jobs:
         with:
           submodules: true
 
-      # The container image carries its own preinstalled toolchain; the
-      # repo lock must drive every leg (site generate included) or the
-      # container's stale metanorma-taste renders the legacy HTML lane
-      # without the WMO furniture.
+      # The bundle installs fresh from rubygems on every run: the doc
+      # repos float on the latest released stack rather than pin a
+      # lockfile, so Pages always renders with the current taste.
       - name: Prepare bundle and private fontist formulas
         env:
           METANORMA_CI_PAT_TOKEN: ${{ secrets.METANORMA_CI_PAT_TOKEN }}
