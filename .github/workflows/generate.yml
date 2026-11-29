@@ -33,7 +33,6 @@ jobs:
       - name: Prepare bundle
         run: |
           unset BUNDLE_GEMFILE RUBYOPT
-          apt-get update -qq && apt-get install -y --no-install-recommends build-essential
           bundle install
 
       - name: Metanorma generate site
