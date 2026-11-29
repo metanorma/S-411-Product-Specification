@@ -30,10 +30,15 @@ jobs:
       # repo lock must drive every leg (site generate included) or the
       # container's stale metanorma-taste renders the legacy HTML lane
       # without the WMO furniture.
-      - name: Prepare bundle
+      - name: Prepare bundle and private fontist formulas
+        env:
+          METANORMA_CI_PAT_TOKEN: ${{ secrets.METANORMA_CI_PAT_TOKEN }}
         run: |
           unset BUNDLE_GEMFILE RUBYOPT
           bundle install
+          bundle exec fontist update
+          bundle exec fontist repo setup metanorma "https://metanorma-ci:${METANORMA_CI_PAT_TOKEN}@github.com/metanorma/fontist-formulas-private"
+          bundle exec fontist repo update metanorma
 
       - name: Metanorma generate site
         run: |
